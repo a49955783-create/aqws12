@@ -1,0 +1,1 @@
+Final package v5.2 - Arabic (RTL). Open index.html to test. Deploy to Vercel by pushing repo and connecting to Vercel.
